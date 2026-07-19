@@ -1,0 +1,73 @@
+<header class="header">
+    HTMLeon's Website
+</header>
+
+<nav class="navigation">
+    <a href="#home">HOME</a> |    <a　href="#portfolio">PORTFOLIO</a> | 
+    <a href="#about">TRIVIA</a>
+</nav>
+
+<!-- The Grid Container -->
+<div class="grid-container">
+    <aside class="sidebar box">
+        <h3>Useful Links</h3>
+        <ul>
+            <li><a href="https://www.thesaurus.com/"　target="_blank">Thesaurus.com</a></li>
+            <li><a href="https://www.khanacademy.org/"　target="_blank">Khan Academy</a></li>
+            <li><a href="https://scholar.google.co.jp/"　target="_blank">Google Scholar</a></li>
+        </ul>
+    </aside>
+    
+    <main class="main-content box">
+        <!-- 4. Main Content (トリビア専用コンテンツ：JavaScriptによるBMI計算機) -->
+        <main class="main-content">
+            
+            
+         
+            <div class="bmi-box">
+                <h3>BMI (Body Mass Index) Calculator</h3>
+                <p>Enter your height and weight below to dynamically compute your BMI and discover your category classification.</p>
+                
+                <form id="bmi-form" onsubmit="return false;">
+                    <div class="form-field">
+                        <label for="height">Height (cm):</label>
+                        <input type="number" id="height" step="0.1" placeholder="e.g. 175" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="weight">Weight (kg):</label>
+                        <input type="number" id="weight" step="0.1" placeholder="e.g. 68" required>
+                    </div>
+                    <button type="button" id="compute-bmi-btn" class="calculate-button">Compute BMI</button>
+                </form>
+
+                <!-- JSでの計算結果が出力されるプレースホルダー -->
+                <div id="bmi-result" class="result-display">
+                    Enter values and click "Compute BMI" to see results.
+                </div>
+            </div>
+        </main>
+     
+  </main>
+    
+    <section class="contact box">
+        <h3>Contact Me</h3>
+        <form action="#" method="POST">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+            
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="20"></textarea><br><br>
+            
+            <button type="submit">Send</button>
+        </form>
+    </section>
+</div>
+
+<footer class="footer">
+  <p>Created: July 19th 2026 | <a href="https://www.linkedin.com/in/leon-yamane/?locale=ja" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+</footer>
+
+<script src="script.js"></script>

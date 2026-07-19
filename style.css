@@ -1,0 +1,45 @@
+/* Basic page reset and font */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header and Footer Styling */
+.header, .footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Navigation Styling */
+.navigation {
+    background-color: #d3e3d3;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Dynamic Grid Layout for the 3 columns */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #ffe599;
+}
+
+.box {
+    padding: 20px;
+}
+
+/* Hyperlink Styling: Removing underlines & adding hover effects */
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: green;
+    font-weight: bold;
+}
